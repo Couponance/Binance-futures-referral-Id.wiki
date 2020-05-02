@@ -1,0 +1,6 @@
+When using the Binance Futures wallet or trading for the first time, you will have the option to enter the [Binance Futures Referral Code](https://couponance.com/offers/binance-futures-referral-code/) FREECASH. By entering our Referral code FREECASH you will be able to take advantage of commissions up to 40% and Futures discounted trades by 10%.
+When Signup with Binance you may have already entered a referral code in order to have commissions discounted by 10% (if you are not yet registered with Binance exchange, do it with our Binance referral Id 12036761 to get benefits from the discount, but the code entered during registration on Binance.com entitles you to a discount only for Spot and Margin trading. In order to take advantage of the discount also on Future trading on Binance, the FREECASH code must be used as shown below.
+To take advantage of the 10% discount and 40% earning in the Futures section of Binance where you can perform long/short operations with leverage up to x125 you need the additional Referral code FREECASH.
+1. Log in to your account
+2. Click on Futures as in the following figure
+[Binance Futures Referral Code get 80% Discount and Earning on trades](https://couponance.com/offers/binance-futures-referral-code/)
